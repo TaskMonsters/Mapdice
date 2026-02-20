@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="192" height="192" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .dice-bg { fill: #2563eb; }
+      .dice-dot { fill: white; }
+    </style>
+  </defs>
+  <rect class="dice-bg" width="192" height="192" rx="32"/>
+  <g transform="translate(48, 48)">
+    <rect class="dice-bg" width="96" height="96" rx="8"/>
+    <circle class="dice-dot" cx="24" cy="24" r="6"/>
+    <circle class="dice-dot" cx="48" cy="48" r="6"/>
+    <circle class="dice-dot" cx="72" cy="24" r="6"/>
+    <circle class="dice-dot" cx="72" cy="72" r="6"/>
+    <circle class="dice-dot" cx="24" cy="72" r="6"/>
+  </g>
+</svg>
